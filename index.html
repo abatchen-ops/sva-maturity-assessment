@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outcomes Management Maturity Assessment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section id="landing" class="panel panel--hero">
+      <p class="eyebrow">Social Ventures Australia</p>
+      <h1>Outcomes Management Maturity Assessment</h1>
+      <p class="intro-copy">
+        Assess your organisation across four core outcomes management pillars and identify where support will deliver the most impact.
+      </p>
+      <button id="start-btn" class="btn btn--primary" type="button">Start Assessment</button>
+    </section>
+
+    <section id="quiz" class="panel panel--card hidden" aria-live="polite">
+      <div class="progress-wrap">
+        <p id="pillar-label" class="pillar-label"></p>
+        <p id="question-counter" class="question-counter"></p>
+      </div>
+      <h2 id="question-text" class="question-text"></h2>
+      <div id="options-container" class="options"></div>
+      <div class="quiz-actions">
+        <button id="next-btn" class="btn btn--secondary" type="button" disabled>Next Question</button>
+      </div>
+    </section>
+
+    <section id="results" class="panel panel--card hidden">
+      <h2>Your Maturity Results</h2>
+      <p class="results-subtitle">Average pillar score out of 4.0</p>
+      <div class="chart-wrap">
+        <canvas id="results-chart"></canvas>
+      </div>
+      <div id="score-summary" class="score-summary"></div>
+      <div id="recommendations" class="recommendations"></div>
+      <button id="restart-btn" class="btn btn--primary" type="button">Run Assessment Again</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
